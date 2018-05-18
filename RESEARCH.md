@@ -47,7 +47,9 @@
 * A tracker which takes input the student's preferences and sets the filters while tracking the list of universities. Colleges/universities can register themselves to be visible for the students.
 
 **TARGET AUDIENCE:**
-* Students, who are looking for universities to join, based on their choices mostly related to geographical, commercial features. 
+* Students, who are looking for universities to join, based on their choices mostly related to geographical, commercial features.
+* Universities, that are expecting the students to join their universities.
+* Alumni, so that they can give their rating to the universities based on the features listed above.
 
 **DATA SOURCES:**
 * Google API for tracking the location of the universities and the features associated with the geographical location.
