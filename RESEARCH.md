@@ -1,7 +1,8 @@
 # Topics we are considering for the project:
 
-# **1. NU Code**
+# **1. NU Code (primary)**
 # **2. D2D Food Delivery**
+# **3. Geo based University Tracker**
 
 ## ****NU Code:****
 
@@ -34,4 +35,19 @@
 * People willing to deliver the food (preferably with a vehicle and google maps)
 
 **DATA SOURCES:**
+* Google API for managing users
 * Google Maps APIs for location tracking/ caching locations of users
+
+## ****Geo based University Tracker:****
+
+**Problem Statement**
+* It is difficult for a student to decide on which univeristy to finalise, if he/she is interested only in parameters temperature/climate, living expenses, cities/tourist spots located nearby, etc.
+
+**Proposed Solution:**
+* A tracker which takes input the student's preferences and sets the filters while tracking the list of universities. Colleges/universities can register themselves to be visible for the students.
+
+**TARGET AUDIENCE:**
+* Students, who are looking for universities to join, based on their choices mostly related to geographical, commercial features. 
+
+**DATA SOURCES:**
+* Google API for tracking the location of the universities and the features associated with the geographical location.
