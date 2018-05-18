@@ -18,7 +18,6 @@
 
 **DATA SOURCES:**
 * Linkedin API for reading skills and to store in the database
-* Google API to check the recent events/conferences attended by the students/mentors and store in the DB
 
 
 ## ****D2D Food Delivery:****
@@ -35,5 +34,4 @@
 * People willing to deliver the food (preferably with a vehicle and google maps)
 
 **DATA SOURCES:**
-* Google APIs for maintaining users preferences like food priorities, recent places visited, etc.
 * Google Maps APIs for location tracking/ caching locations of users
