@@ -6,28 +6,28 @@
 ## ****NU Code:****
 
 **Problem Statement**
-In any field of education, theoretical knowledge is just as important as practical knowledge. As individuals in graduate school, it is very important for students to go beyond classroom experience and figure out avenues to supplement that learning. While there are a lot of platforms which open source projects on the internet, there is a lack of inter-personal communication between the contributors as well as the mentors. This obstructs the ability to optimise the learning for contributors. 
+* In any field of education, theoretical knowledge is just as important as practical knowledge. As individuals in graduate school, it is very important for students to go beyond classroom experience and figure out avenues to supplement that learning. While there are a lot of platforms which open source projects on the internet, there is a lack of inter-personal communication between the contributors as well as the mentors. This obstructs the ability to optimise the learning for contributors. 
 
 **Proposed Solution:**
-Having a university oriented platform would enable students to connect with each other & share knowledge which would in turn enhance their learning and growth. Moreover, experts from the industry around the university as well the alumni can mentor students. This tool along with classroom learning will maximize the knowledge and experience students will get from their grad school.This will also provide mentors and experts with a pool of potential employees to choose from. This process will help them gauge the students better as there will be constant interaction between the two parties. 
+* Having a university oriented platform would enable students to connect with each other & share knowledge which would in turn enhance their learning and growth. Moreover, experts from the industry around the university as well the alumni can mentor students. This tool along with classroom learning will maximize the knowledge and experience students will get from their grad school.This will also provide mentors and experts with a pool of potential employees to choose from. This process will help them gauge the students better as there will be constant interaction between the two parties. 
 
 **TARGET AUDIENCE:**
-Students, who have a project Idea and are looking for contributors
-Students, who are looking to contribute to some projects
-Professionals and Alumni , who are willing to mentor students 
+* Students, who have a project Idea and are looking for contributors
+* Students, who are looking to contribute to some projects
+* Professionals and Alumni , who are willing to mentor students 
 
 **DATA SOURCES:**
-* Linkedin
-* API
+* Linkedin API for reading skills and to store in the database
+* Google API to check the recent events/conferences attended by the students/mentors and store in the DB
 
 
 ## ****D2D Food Delivery:****
 
 **Problem Statement**
-It can be observed that food is wasted in bulk amounts in a lot of occasions like house parties, organizational events, meetups, etc. The food that is in excess cannot be stored for long, or might not find a suitable storage method if they'd want to. At the same time, a lot of people (like students in universities who stay far from those events where the above kind of events happen) remain hungry and search for food. There is no proper means to sort this imbalance.
+* It can be observed that food is wasted in bulk amounts in a lot of occasions like house parties, organizational events, meetups, etc. The food that is in excess cannot be stored for long, or might not find a suitable storage method if they'd want to. At the same time, a lot of people (like students in universities who stay far from those events where the above kind of events happen) remain hungry and search for food. There is no proper means to sort this imbalance.
 
 **Proposed Solution:**
-We came up with a simple solution where the food that is being wasted in the events reaches the hungry souls where a third person would like to deliver the food from the event to the destination.
+* We came up with a simple solution where the food that is being wasted in the events reaches the hungry souls where a third person would like to deliver the food from the event to the destination.
 
 **TARGET AUDIENCE:**
 * People with excess food in hand
@@ -35,5 +35,5 @@ We came up with a simple solution where the food that is being wasted in the eve
 * People willing to deliver the food (preferably with a vehicle and google maps)
 
 **DATA SOURCES:**
-* Google APIs for maintaining users
+* Google APIs for maintaining users preferences like food priorities, recent places visited, etc.
 * Google Maps APIs for location tracking/ caching locations of users
