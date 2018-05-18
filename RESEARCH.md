@@ -1,8 +1,24 @@
 # Topics we are considering for the project:
 
-# **1. Northeastern soc (primary)**
+# **1. NU Code**
 # **2. D2D Food Delivery**
 
+## ****NU Code:****
+
+**Problem Statement**
+In any field of education, theoretical knowledge is just as important as practical knowledge. As individuals in graduate school, it is very important for students to go beyond classroom experience and figure out avenues to supplement that learning. While there are a lot of platforms which open source projects on the internet, there is a lack of inter-personal communication between the contributors as well as the mentors. This obstructs the ability to optimise the learning for contributors. 
+
+**Proposed Solution:**
+Having a university oriented platform would enable students to connect with each other & share knowledge which would in turn enhance their learning and growth. Moreover, experts from the industry around the university as well the alumni can mentor students. This tool along with classroom learning will maximize the knowledge and experience students will get from their grad school.This will also provide mentors and experts with a pool of potential employees to choose from. This process will help them gauge the students better as there will be constant interaction between the two parties. 
+
+**TARGET AUDIENCE:**
+Students, who have a project Idea and are looking for contributors
+Students, who are looking to contribute to some projects
+Professionals and Alumni , who are willing to mentor students 
+
+**DATA SOURCES:**
+* Linkedin
+* API
 
 
 ## ****D2D Food Delivery:****
