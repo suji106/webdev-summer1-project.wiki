@@ -14,9 +14,9 @@ It can be observed that food is wasted in bulk amounts in a lot of occasions lik
 We came up with a simple solution where the food that is being wasted in the events reaches the hungry souls where a third person would like to deliver the food from the event to the destination.
 
 **TARGET AUDIENCE:**
-People with excess food in hand
-People with no food
-People willing to deliver the food (preferably with a vehicle and google maps)
+* People with excess food in hand
+* People with no food
+* People willing to deliver the food (preferably with a vehicle and google maps)
 
 **DATA SOURCES:**
 * Google APIs for maintaining users
