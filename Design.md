@@ -2,7 +2,7 @@ We have finalized our project topic: NU Code. Find the UML and sequence diagrams
 
 
 ## UML Diagram
-![UML Diagram](https://github.com/suji106/webdev-summer1-project/blob/master/Design/uml_120618.JPG)
+![UML Diagram](https://github.com/suji106/webdev-summer1-project/blob/master/Design/Latest.png)
 
 
 ![Contributor Sequence Diagram](https://github.com/suji106/webdev-summer1-project/blob/master/Design/Contributor_Sequence_Diagram.jpeg)
