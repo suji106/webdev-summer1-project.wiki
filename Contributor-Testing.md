@@ -1,4 +1,4 @@
-Bob/bob as contributor
+bob/bob as contributor
 
  *Please select the login type as Contributor in the dropdown list, to login as contributor 
 
